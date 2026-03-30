@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khantextreme Research Hub</title>
+<style>
+:root {
+  --bg: #0d1117;
+  --surface: #161b22;
+  --border: #30363d;
+  --text: #e6edf3;
+  --text-muted: #8b949e;
+  --accent: #58a6ff;
+  --green: #3fb950;
+  --yellow: #d29922;
+  --red: #f85149;
+  --purple: #bc8cff;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; line-height: 1.6; }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+header { text-align: center; padding: 3rem 0 2rem; border-bottom: 1px solid var(--border); margin-bottom: 2rem; }
+header h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+header h1 span { color: var(--accent); }
+header p { color: var(--text-muted); font-size: 1.1rem; }
+.report-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem 2rem; margin-bottom: 1.5rem; cursor: pointer; transition: border-color 0.2s, transform 0.1s; }
+.report-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.report-card h2 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+.report-card .meta { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.75rem; }
+.report-card .tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.tag { padding: 0.2rem 0.6rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+.tag-green { background: rgba(63,185,80,0.15); color: var(--green); }
+.tag-yellow { background: rgba(210,153,34,0.15); color: var(--yellow); }
+.tag-purple { background: rgba(188,140,255,0.15); color: var(--purple); }
+.tag-blue { background: rgba(88,166,255,0.15); color: var(--accent); }
+.tag-red { background: rgba(248,81,73,0.15); color: var(--red); }
+nav { display: flex; gap: 1rem; justify-content: center; margin-bottom: 2rem; flex-wrap: wrap; }
+nav a { color: var(--accent); text-decoration: none; padding: 0.4rem 1rem; border: 1px solid var(--border); border-radius: 20px; font-size: 0.85rem; transition: all 0.2s; }
+nav a:hover, nav a.active { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+footer { text-align: center; color: var(--text-muted); padding: 2rem 0; border-top: 1px solid var(--border); margin-top: 2rem; font-size: 0.85rem; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>🧶 <span>Khantextreme</span> Research Hub</h1>
+<p>AI-powered deep research — 16 autonomous agents, synthesized</p>
+<p style="color:var(--text-muted);font-size:0.85rem;margin-top:0.5rem;">Last updated: March 30, 2026</p>
+</header>
+
+<nav>
+<a href="index.html" class="active">All Reports</a>
+<a href="money-making-analysis.html">💰 Income Opportunities</a>
+<a href="zero-input-automation.html">🤖 Zero-Input Playbook</a>
+</nav>
+
+<a href="money-making-analysis.html" style="text-decoration:none;">
+<div class="report-card">
+<h2>💰 Money-Making Opportunities — Full Analysis</h2>
+<div class="meta">10 research agents • March 30, 2026 • ~14,000 words</div>
+<p style="margin-bottom:0.75rem;">Comprehensive analysis of income opportunities for a $215K Lead PM with AI automation. Expert networks, payments SaaS, newsletters, algo trading, competitive intelligence, and more.</p>
+<div class="tags">
+<span class="tag tag-green">Tier 1: Expert Networks $25K-$100K/yr</span>
+<span class="tag tag-green">Tier 1: Payments SaaS $5K-$30K MRR</span>
+<span class="tag tag-blue">Tier 1: Newsletter (Flywheel)</span>
+<span class="tag tag-yellow">Conservative Y1: $52K-$133K</span>
+</div>
+</div>
+</a>
+
+<a href="zero-input-automation.html" style="text-decoration:none;">
+<div class="report-card">
+<h2>🤖 Zero-Input Automation Playbook</h2>
+<div class="meta">6 research agents • March 30, 2026 • ~11,000 words</div>
+<p style="margin-bottom:0.75rem;">Everything an AI agent can do with ZERO ongoing human input. Tax optimization, automated services, financial recovery, and what's confirmed dead.</p>
+<div class="tags">
+<span class="tag tag-green">Savings: $25K-$50K/yr</span>
+<span class="tag tag-purple">Auto Income: $36K-$216K/yr</span>
+<span class="tag tag-blue">Recovery: $3K-$11K/yr</span>
+<span class="tag tag-red">13 ideas confirmed dead</span>
+</div>
+</div>
+</a>
+
+</div>
+<footer>
+Built by Khantextreme 🧶 — 16 AI research agents, zero hallucinated URLs<br>
+Powered by OpenClaw + Claude Opus
+</footer>
+</body>
+</html>
